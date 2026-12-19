@@ -1,0 +1,32 @@
+.navbar {
+    background-color: lightblue;
+    display: flex;
+    justify-content: space-evenly;
+}
+a {
+    text-decoration: none;
+    COLOR: black;
+    
+}
+
+li {
+    list-style-type: none;
+    display: inline;
+    background-color: rgb(107, 147, 91);
+}
+
+.outer {
+    height: 400px;
+    widhth: 400px;
+    display: flex;
+    justify-content: center;   /*centers the inner div horizontally within the outer div*/
+    align-items: center;  /* centers the inner div vertically within the outer div */
+    background-color:cadetblue;  /* sets the background color of the outer div */
+}
+
+.inner {
+    height: 200px;
+    width: 200px;
+    background-color: coral;
+    align-self: flex-start;  /* align-self overrides the align-items property of the parent for this specific element because align-self has higher priority than align-items */
+}
