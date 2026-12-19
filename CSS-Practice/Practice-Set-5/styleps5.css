@@ -1,0 +1,10 @@
+#box1 {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(66, 75, 69);
+
+    background-image: url('nature.jpg');
+    background-size:cover;
+    position: fixed;
+    right: 0px;
+}
