@@ -114,3 +114,57 @@ span {
     font-size: 0.85rem;
     font-weight: 700;
 }
+
+
+
+/** Panel **/
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-options p {
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-options {
+    width: 70%;
+    font-size: 0.85rem;
+}
+
+.panel-deals {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/** Hero Section **/
+/* .hero-section {
+    background-image: image-set(url("hero_image1.avif") 1x, url("hero_image2.avif") 1x, url("hero_image3.avif") 1x, url("hero_image4.avif") 1x);
+    height: 442px;
+    background-size: cover;
+    background-position: center;
+} */
+
+.hero-section {
+    display: flex;
+    gap: 12px;
+    padding: 10px 24px;
+}
+
+.hero-card {
+    flex: 1;
+    height: 442px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+}
+
+.hero-card-1 { background-image: url("hero_image1.avif"); }
+.hero-card-2 { background-image: url("hero_image2.avif"); }
+.hero-card-3 { background-image: url("hero_image3.avif"); }
+.hero-card-4 { background-image: url("hero_image4.avif"); }
